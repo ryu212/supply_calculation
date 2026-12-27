@@ -1,0 +1,2 @@
+source E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader/gdbinit/symbols
+source E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader/gdbinit/connect

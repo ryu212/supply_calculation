@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/CMakeFiles/bootloader
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/CMakeFiles/bootloader.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/CMakeFiles/bootloader-complete.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+E:/KLTN/firmware/supply_calculation/supply_calculation/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

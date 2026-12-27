@@ -1,0 +1,1 @@
+https://e2e.ti.com/support/amplifiers-group/amplifiers/f/amplifiers-forum/603917/ina219-offset-current-value-through-i2c-when-real-iout-0a
